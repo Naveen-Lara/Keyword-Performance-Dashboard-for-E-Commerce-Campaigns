@@ -64,23 +64,39 @@ This project helps marketing and data teams identify:
 
 ## 📈 Power BI Dashboard Pages
 
-### **1. Executive Overview**
-- KPIs: Total Sales, ROAS, Ad Spend, CTR, Conversion Rate  
-- KPI variance from last period (trend indicators)
+### **1️⃣ Executive Overview**
+- KPIs: **Total Sales, ROAS, Ad Spend, CTR, Conversion Rate**  
+- KPI variance indicators to compare with the previous period  
+- Trendlines for key performance metrics  
+- Channel-wise ROAS visualization for quick comparison  
 
-### **2. Campaign Insights**
-- Campaign-wise Sales & ROAS (Bar Chart)  
-- High Spend vs Low ROAS (Bubble Chart)  
-- Top performing campaigns
+💡 *Insight:*  
+“During Q1 campaigns, total sales peaked during festive periods, with AMS channels driving the highest ROAS.”
 
-### **3. Keyword Insights**
-- Top 10 Keywords by Sales  
-- CTR vs Conversion Rate analysis  
-- Underperforming keyword alerts  
+<img width="484" height="273" alt="Executive Overview" src="https://github.com/user-attachments/assets/253ca1e7-7a79-4113-aeca-e64ce2d08016" />
 
-### **4. Audience Insights**
-- Regional ROAS Heatmap  
-- Ad Type and Placement Performance  
+
+### **2️⃣ Campaign Insights**
+- Campaign-wise **Sales & ROAS (Bar Chart)**  
+- **High Spend vs Low ROAS (Bubble Chart)** to identify inefficient campaigns  
+- **Top Performing Campaigns** analysis using filters and ranking visuals  
+
+💡 *Insight:*  
+“Festive campaigns delivered strong returns, while certain high-spend campaigns underperformed in ROAS — highlighting reallocation opportunities.”
+
+<img width="383" height="218" alt="Campaign and Keyword insights" src="https://github.com/user-attachments/assets/3e228c36-1ab8-435a-b145-186f3afe3360" />
+
+
+### **3️⃣ Keyword Insights**
+- **Top 10 Keywords by Sales and ROAS**  
+- **CTR vs Conversion Rate (Scatter Plot)** to evaluate keyword efficiency  
+- **Underperforming Keyword Alerts** with conditional formatting  
+
+💡 *Insight:*  
+“Keywords like ‘omega 3’ achieved high CTR but low conversion — indicating a need for better targeting or landing page optimization.”
+  
+<img width="389" height="221" alt="Audience   Region Insights" src="https://github.com/user-attachments/assets/636a255e-bca1-4a77-a557-a27a1f3bae66" />
+
 
 ---
 
